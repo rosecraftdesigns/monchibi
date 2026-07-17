@@ -1,2 +1,2 @@
 # monchibi
-fun game to share
+cool game to share
