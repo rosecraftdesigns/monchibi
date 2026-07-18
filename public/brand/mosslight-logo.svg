@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-labelledby="title desc">
+  <title id="title">Monchibis</title><desc id="desc">Mosslight Hollow</desc>
+  <g transform="translate(8 18) scale(1.2)"><path fill="#173f35" d="M20 73c0-24 19-43 44-43s44 19 44 43c0 25-20 43-44 43S20 98 20 73Z"/><path fill="#3e7251" d="M55 35C36 32 25 19 27 6c16-1 29 7 36 24L55 35Zm18 0C92 32 103 19 101 6 85 5 72 13 65 30l8 5Z"/><path fill="#f2b84b" d="M64 40c3 8 6 11 14 14-8 3-11 6-14 14-3-8-6-11-14-14 8-3 11-6 14-14Z"/><circle cx="48" cy="78" r="7" fill="#fff4d6"/><circle cx="80" cy="78" r="7" fill="#fff4d6"/><path fill="none" stroke="#fff4d6" stroke-linecap="round" stroke-width="4" d="M57 91c4 4 10 4 14 0"/><path fill="none" stroke="#f2b84b" stroke-linecap="round" stroke-width="7" d="M25 77C6 83 7 109 29 115M103 77c19 6 18 32-4 38"/></g>
+  <text x="166" y="105" fill="#173f35" font-family="Mosslight Display, Georgia, serif" font-size="76" font-weight="900" letter-spacing="1">MONCHIBIS</text>
+  <path stroke="#f2b84b" stroke-width="4" stroke-linecap="round" d="M170 139h42m486 0h42"/>
+  <text x="230" y="151" fill="#3e7251" font-family="Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="8">MOSSLIGHT HOLLOW</text>
+</svg>

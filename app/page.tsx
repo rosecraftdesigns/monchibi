@@ -644,6 +644,14 @@ function ProgressBar({
   );
 }
 
+function MossIcon({ name, className = "" }: { name: string; className?: string }) {
+  return (
+    <svg className={`moss-icon ${className}`} aria-hidden="true">
+      <use href={`/brand/icons.svg#${name}`} />
+    </svg>
+  );
+}
+
 function CreatureArt({
   id,
   progress,
@@ -1125,14 +1133,10 @@ export default function Home() {
       <main className="onboarding-shell">
         <div className="paper-grain" aria-hidden="true" />
         <header className="onboarding-header">
-          <div className="brand-mark" aria-hidden="true"><span>✦</span></div>
-          <div>
-            <p className="eyebrow">Welcome to Mosslight Hollow</p>
-            <h1>Monchibis</h1>
-          </div>
+          <img className="onboarding-logo" src="/brand/mosslight-logo.svg" alt="Monchibis — Mosslight Hollow" />
           <div className="onboarding-actions">
-            <button className="quiet-button" type="button" onClick={() => setOpeningOpen(true)}>Replay opening</button>
-            <button className="quiet-button" type="button" onClick={() => setGuideOpen(true)}>How to play</button>
+            <button className="quiet-button icon-button" type="button" onClick={() => setOpeningOpen(true)}><MossIcon name="opening" />Replay opening</button>
+            <button className="quiet-button icon-button" type="button" onClick={() => setGuideOpen(true)}><MossIcon name="help" />How to play</button>
           </div>
         </header>
 
@@ -1213,8 +1217,7 @@ export default function Home() {
       <div className="paper-grain" aria-hidden="true" />
       <header className="game-header">
         <a className="brand-lockup" href="#battle" aria-label="Monchibis battle clearing">
-          <span className="brand-mark mini" aria-hidden="true"><span>✦</span></span>
-          <span><b>MONCHIBIS</b><small>Mosslight Hollow</small></span>
+          <img src="/brand/mosslight-logo.svg" alt="" />
         </a>
 
         <div className="trainer-status" aria-label={`Trainer level ${currentTrainerLevel}`}>
@@ -1232,11 +1235,11 @@ export default function Home() {
 
         <div className="header-actions">
           <div className="seed-count" aria-label={`${game.sunseeds} Sunseeds`}>
-            <span aria-hidden="true">✦</span><b>{game.sunseeds}</b><small>Sunseeds</small>
+            <MossIcon name="seed" /><b>{game.sunseeds}</b><small>Sunseeds</small>
           </div>
-          <button className="quiet-button" type="button" onClick={() => setCollectionOpen(true)}>Homebase</button>
-          <button className="quiet-button header-opening-button" type="button" onClick={() => setOpeningOpen(true)}>Opening</button>
-          <button className="quiet-button" type="button" onClick={() => setGuideOpen(true)}>Help</button>
+          <button className="quiet-button icon-button" type="button" onClick={() => setCollectionOpen(true)}><MossIcon name="home" />Homebase</button>
+          <button className="quiet-button icon-button header-opening-button" type="button" onClick={() => setOpeningOpen(true)}><MossIcon name="opening" />Opening</button>
+          <button className="quiet-button icon-button" type="button" onClick={() => setGuideOpen(true)}><MossIcon name="help" />Help</button>
         </div>
       </header>
 

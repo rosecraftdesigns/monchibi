@@ -27,8 +27,8 @@ export async function generateMetadata(): Promise<Metadata> {
     description,
     applicationName: "Monchibis",
     icons: {
-      icon: "/creatures/cindlet.png",
-      apple: "/creatures/cindlet.png",
+      icon: "/brand/mosslight-mark.svg",
+      apple: "/brand/mosslight-mark.svg",
     },
     openGraph: {
       type: "website",
